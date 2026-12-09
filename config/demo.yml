@@ -1,0 +1,8 @@
+# Synthetic fixture identities for the Rails test suite only.
+test:
+  hosts:
+    - sure-demo.pikapod.net
+    - demo.sure.am
+    - app.sure.am
+  email: user@example.com
+  password: Password1!

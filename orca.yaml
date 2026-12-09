@@ -1,0 +1,10 @@
+scripts:
+  setup: |
+    BUNDLE_FROZEN=true bundle install
+    npm ci
+    npm run tokens:build
+setupAgentStartupPolicy: wait-for-setup
+defaultTabs:
+  - title: Implementation
+  - title: Sure ORCA verification
+    command: git status --short
